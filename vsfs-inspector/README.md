@@ -54,13 +54,15 @@ continue. Check the diagnostic and final status for each image. To run a
 memory check with Valgrind installed, use `make test-valgrind`. Run
 `make clean` to remove the executable.
 
-## Implementation and course scaffold
+## What I implemented
 
-| Files | Contribution |
-| --- | --- |
-| `statimg.c` | Omar Kashmoola completed the directory traversal, reference counting, direct and indirect block inspection, and consistency diagnostics. The CSC 139 starter supplied the main program structure and block-reading helpers. |
-| `vsfs.h`, `Makefile`, `test_imgs/` | CSC 139 course scaffold, including format definitions, build targets, and test images. |
+In `statimg.c`, I completed the recursive directory traversal, counted
+references to each inode, inspected direct and indirect block pointers, and
+checked for inconsistencies in the bitmaps, block ownership, and link counts.
 
-The on-disk structs follow the fixed little-endian layout defined for CSC 139.
-The project reports inconsistencies so the image can be examined in its
-original state. Support for other image layouts would require a separate parser.
+## What the instructor provided
+
+The CSC 139 starter supplied the main program structure, the `fs_ctx_t`
+context, and the `read_block()` and `get_bit()` helpers in `statimg.c`.
+The instructor also provided `vsfs.h`, the `Makefile`, and all eight test
+images in `test_imgs/`.
