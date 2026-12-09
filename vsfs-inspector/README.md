@@ -8,7 +8,7 @@ it finds. It opens each image read-only.
 ## Build and run
 
 Use a little-endian x86-64 Linux environment (Ubuntu or WSL works) with GCC and
-GNU Make installed. Run these commands in the repository root.
+GNU Make installed. Run these commands from the folder that contains Makefile.
 
 ```sh
 make
